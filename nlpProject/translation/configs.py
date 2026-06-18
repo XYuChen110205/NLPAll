@@ -1,0 +1,11 @@
+config={
+    "src_langeuage":"en",
+    "tgt_language":"zh",
+    "src_vob_size":53368,
+    "tgt_vob_size":73498,
+    "dim":100,
+    "src_seq_len":50,
+    "tgt_seq_len":50,
+    "encoder_hidden_size":512,
+    "decoder_hidden_size":512,
+}

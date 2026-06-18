@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+*.pyo
+.idea/
+*.dat
+SMSSpamCollection
+nlpProject/translation/data/*.csv
+model_output/
