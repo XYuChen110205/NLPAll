@@ -6,3 +6,4 @@ __pycache__/
 SMSSpamCollection
 nlpProject/translation/data/*.csv
 model_output/
+nlpProject copy/

@@ -66,14 +66,3 @@ def main():
 # print(__name__) #直接运行__name__='__main__'，如果是其它的模块导入，__name__='word2seq'
 if __name__ == '__main__':
     main()
-#     ws=Word2seq()
-    # ws.fit('dun say so early as  hor'.split())
-    # ws.fit('dun say say say say say say so early hor'.split())
-    # ws.fit('WINNER!! As a valued network customer you'.lower().split())
-    # ws.build_vob(2,max_count=5,max_features=10000)
-    # sentence="dun hello so as".split()
-    # indices=ws.transform(sentence)
-    # print(indices)
-    # sentence="dun hello so as early you".split()
-    # indices=ws.transform(sentence)
-    # print(indices)

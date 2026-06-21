@@ -37,34 +37,3 @@ def get_loader(ws):
     train_loader = DataLoader(dataset=train_ds, batch_size=16, shuffle=True, collate_fn=collate_fn)
     test_loader = DataLoader(dataset=test_ds, batch_size=16, shuffle=False, collate_fn=collate_fn)
     return train_loader,test_loader
-
-# print(__name__)
-
-# if __name__ == '__main__':
-    # get_loader()
-    # ds=SMSSpamDataset()
-    # print(ds[0:2])
-    # # print(ds[0:10])
-    # # print(len(ds))
-    # # for i in range(len(ds)):
-    # #     print(ds[i])
-    #
-    # loader=DataLoader(dataset=ds,batch_size=16,shuffle=False,collate_fn=collate_fn)
-    # for x,y in loader:
-    #     x=torch.tensor(x,dtype=torch.long)
-    #     y=torch.tensor(y,dtype=torch.long)
-    #     print(x)
-    #     print(y)
-    #     break
-    # ds = SMSSpamDataset()
-    # train_len=int(len(ds)*0.8)
-    # test_len=len(ds)-train_len
-    # train_ds,test_ds=random_split(dataset=ds,lengths=[train_len,test_len])
-    # train_loader=DataLoader(dataset=train_ds, batch_size=16, shuffle=True, collate_fn=collate_fn)
-    # test_loader=DataLoader(dataset=test_ds, batch_size=16, shuffle=False, collate_fn=collate_fn)
-    # for x, y in train_loader:
-    #     x=torch.tensor(x,dtype=torch.long)
-    #     y=torch.tensor(y,dtype=torch.long)
-    #     print(x)
-    #     print(y)
-    #     break

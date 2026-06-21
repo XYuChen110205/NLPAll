@@ -1,18 +1,7 @@
 from datasets import get_loader
 from models import Encoder,Decoder,Seq2seq
 from configs import config
-# if __name__ == '__main__':
-#     encoder=Encoder()
-#     decoder=Decoder()
-#     train_loader,test_loader=get_loader()
-#     for data in train_loader:
-#         print(data['source']) #batch_size,seq_len
-#         print(data['source_len'])
-#         encoder_hidden_state=encoder(data['source'],data['source_len'])
-#         decoder(encoder_hidden_state,data['target'])
-#         print(data['target'])
-#         print(data['target_len'])
-#         break
+
 import torch.optim as optim
 import torch.nn.functional as F
 from tqdm import tqdm
